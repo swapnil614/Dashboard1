@@ -1,7 +1,7 @@
 {
   "name": "My Sheet App",
   "short_name": "SheetApp",
-  "start_url": "./index.html",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#1a73e8",
